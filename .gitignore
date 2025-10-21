@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+
+# Build artifacts (if you ever use a build tool like webpack/rollup)
+/dist
+/build
+
+# Common editor/OS files
+.DS_Store # macOS file
+.vscode # VS Code settings folder
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
